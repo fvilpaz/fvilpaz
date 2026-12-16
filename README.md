@@ -77,7 +77,8 @@ supplier orders via email, AI-powered restock analysis (Google Gemini),
 sommelier notes with voice dictation, and Excel bulk import.
 Built for Meliá Hotels International.
 
-- 🔒 *Private project: the code is not public. A public demo is on the way.*
+- 🔒 *Private project: the code is not public.*
+- 🍷 **[Live demo](https://fvilpaz.github.io/someliar-demo/)** with made-up data, in Spanish and English
 
 ---
 
