@@ -92,6 +92,61 @@ Installable PWA that works offline, built with vanilla HTML, CSS and JavaScript 
 
 ---
 
+### 🚗 CarLog · Car Technical Record (PWA)
+Technical record of the car I carry on my phone: the status of every system, repair and inspection history with
+mileage and cost, archived invoices, a maintenance plan by mileage or date, and the garages I trust.
+Installable PWA that works offline, built with vanilla HTML, CSS and JavaScript.
+
+- 🚗 **[Live demo](https://fvilpaz.github.io/AudiA4/demo.html)** with made-up data
+
+---
+
+### 📅 David Planner · Shift Scheduler (PWA)
+Weekly shift scheduler, installable and serverless: the data stays on the device. Copy shifts and weeks, swaps,
+PDF printing, backups, and Fervis, an AI assistant (Groq) that answers who works when using data the app computes itself.
+49 automated tests.
+
+- 📅 **[Live demo](https://fvilpaz.github.io/david-planner/?demo)**
+
+---
+
+### 🍽️ Gestión Hostelería · Event Management
+The general version of AuryApp, built for any hospitality business. The demo shows events and the floor plan:
+create and edit events, run sheet and setup, sections and waiters, and move tables with a lock against accidental changes.
+What the visitor creates stays in their browser and is deleted after 24 hours.
+
+- 🍽️ **[Live demo](https://fvilpaz.github.io/gestion-hosteleria-demo/)** with made-up data
+
+---
+
+### 💪 Health Tracker · Health & Training (PWA)
+Health and training tracker: weight and measurements with charts, gym plan with a plan builder, guided home workouts,
+meal suggestions (plate method) based on diet, allergies and conditions, and lab results read from PDF.
+Data stays in the browser, with automatic backups. 192 tests, GitHub Actions deployment and security audit.
+
+- 📄 **[Source code](https://github.com/fvilpaz/health-tracker)**
+- 💪 **[Open the app](https://fvilpaz.github.io/health-tracker/)**
+
+---
+
+### 📈 MyCryptoFolio · Crypto Portfolio Tracker (PWA)
+Crypto portfolio tracker with live prices from 4 sources, no sign-up and data kept in the browser.
+Three-bucket strategy (Core, Satellites and Safe haven) with targets, a monthly allocation that corrects deviations,
+staking and an AI assistant. Zero server cost.
+
+- 📈 **[Open the app](https://mycryptofolio.app/)**
+
+---
+
+### 🧠 MasterMind · AI Learning Platform
+Tutor agent built on Gemini and Claude with a swappable course architecture: each subject has its own specialised agent.
+Two-step login, guest mode, pomodoro sessions and adaptive progression. Runs on Google Cloud Run.
+
+- 📄 **[README](https://github.com/fvilpaz/MasterMind#readme)**
+- 🧠 **[fv-mastermind.com](https://fv-mastermind.com)**
+
+---
+
 ### 👨‍🍳 Cañitas Maite · Interactive Training Platform
 Interactive training platform for a Michelin-star restaurant team.  
 Built to centralize menu knowledge, allergens, quizzes and internal certification.  
