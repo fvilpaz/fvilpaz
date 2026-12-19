@@ -206,7 +206,7 @@ Building custom tools and automation for real clients and real operational probl
 
 - 🏫 **42 Málaga** — ✅ 2nd circle completed · C, systems, security and peer-based learning · Left to co-found a startup
 - 🎓 **CS50 Harvard** — 🚧 In progress · Computer science foundations: algorithms, memory, data structures
-- 🌐 **IFCD0110 Web Development Certification** — ✅ Completed · Official certificate in process
+- 🌐 **Certificado de Profesionalidad IFCD0110** — ✅ Completed · Web page design and publishing · Junta de Andalucía · April – December 2026
 - 🔄 **Ongoing learning** — MoureDev Pro · freeCodeCamp · Udacity · TryHackMe
 
 ---
